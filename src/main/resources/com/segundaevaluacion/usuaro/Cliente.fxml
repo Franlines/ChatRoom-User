@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.ListView?>
+<BorderPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.segundaevaluacion.usuaro.ClienteController">
+    <center>
+        <SplitPane dividerPositions="0.7">
+            <TextArea fx:id="mensajesArea" editable="false" />
+            <ListView fx:id="clientesConectadosList" />
+        </SplitPane>
+    </center>
+    <bottom>
+        <HBox>
+            <TextField fx:id="mensajeField" HBox.hgrow="ALWAYS" />
+            <Button text="Enviar" onAction="#enviarMensaje" />
+            <Button fx:id="enviarImagenButton" text="Enviar Imagen" onAction="#enviarImagen"/>
+        </HBox>
+    </bottom>
+</BorderPane>
